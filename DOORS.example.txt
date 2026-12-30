@@ -1,0 +1,5 @@
+# Copy this file to DOORS.txt and add your approved public sign names.
+# Place one name per line. Remove the leading # to use an example.
+# Main Desk
+# North Entry
+# Delivery Gate

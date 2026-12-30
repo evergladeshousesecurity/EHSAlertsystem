@@ -1,0 +1,15 @@
+node_modules/
+.wrangler/
+.dev.vars
+doorbell-secrets.json
+sign-*.html
+doorbell-*.json*
+desk-access.html
+*.csv
+.env*
+
+print-all.html
+DOORS.txt
+*.log
+*.sqlite*
+.DS_Store

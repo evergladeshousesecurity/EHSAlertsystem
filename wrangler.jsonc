@@ -1,0 +1,12 @@
+{
+  "name": "qr-doorbell",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Request logs would contain sign codes, so they stay off.
+  "observability": { "enabled": false },
+  "vars": { "NTFY_SERVER": "https://ntfy.sh", "RETENTION_DAYS": "90" },
+  "durable_objects": { "bindings": [{ "name": "DESK", "class_name": "Desk" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Desk"] }]
+}

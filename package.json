@@ -1,0 +1,20 @@
+{
+  "name": "qr-doorbell",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node setup.mjs",
+    "new-code": "node setup.mjs --new-code",
+    "test": "node --test test/desk.test.mjs test/setup.test.mjs",
+    "demo": "node test/demo.mjs",
+    "check": "node setup.mjs --check"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0",
+    "miniflare": "5.20261217.1"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "license": "MIT"
+}
